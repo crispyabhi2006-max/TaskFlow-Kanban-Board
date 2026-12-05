@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TaskFlow - a clean Kanban workspace for organizing tasks.">
+  <title>TaskFlow | Kanban Workspace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="TaskFlow home"><span class="brand-mark">T</span> TaskFlow</a>
+      <span class="topbar-note">Your work, in flow.</span>
+      <div class="avatar" aria-label="User profile">A</div>
+    </header>
+
+    <main class="main-content">
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">WORKSPACE / MY TASKS</p>
+          <h1>Good things get done <span>one task at a time.</span></h1>
+          <p class="subtitle">Plan your day, track progress, and keep moving forward.</p>
+        </div>
+        <div class="date-chip">✦ &nbsp; WEEKLY OVERVIEW</div>
+      </section>
+
+      <form class="add-task-form" aria-label="Add a task form">
+        <label class="sr-only" for="new-task">Task title</label>
+        <input id="new-task" type="text" placeholder="What needs to get done?" disabled>
+        <label class="sr-only" for="new-priority">Priority</label>
+        <select id="new-priority" disabled>
+          <option>Medium priority</option>
+          <option>Low priority</option>
+          <option>High priority</option>
+        </select>
+        <button type="button" disabled>＋ Add task</button>
+      </form>
+
+      <section class="board" aria-label="Kanban board">
+        <section class="column" aria-labelledby="todo-heading">
+          <div class="column-header">
+            <div class="column-title"><span class="status-dot todo-dot"></span><h2 id="todo-heading">To Do</h2><span class="count">3</span></div>
+            <span class="column-menu">•••</span>
+          </div>
+          <div class="task-list">
+            <article class="task-card">
+              <div class="card-top"><span class="tag priority-high">HIGH</span><span class="card-menu">•••</span></div>
+              <h3>Finalize landing page design</h3>
+              <p>Review the hero section and update the call-to-action.</p>
+              <div class="card-footer"><span class="due-date">◷ Dec 08, 2026</span><span class="assignee">AS</span></div>
+            </article>
+            <article class="task-card">
+              <div class="card-top"><span class="tag priority-medium">MEDIUM</span><span class="card-menu">•••</span></div>
+              <h3>Prepare project documentation</h3>
+              <p>Write setup instructions and outline key features.</p>
+              <div class="card-footer"><span class="due-date">◷ Dec 10, 2026</span><span class="assignee purple">AS</span></div>
+            </article>
+            <article class="task-card">
+              <div class="card-top"><span class="tag priority-low">LOW</span><span class="card-menu">•••</span></div>
+              <h3>Collect user feedback</h3>
+              <p>Prepare a short list of questions for testers.</p>
+              <div class="card-footer"><span class="due-date">◷ Dec 12, 2026</span><span class="assignee green">AS</span></div>
+            </article>
+          </div>
+          <button class="add-card" type="button" disabled>＋ Add a card</button>
+        </section>
+
+        <section class="column" aria-labelledby="progress-heading">
+          <div class="column-header">
+            <div class="column-title"><span class="status-dot progress-dot"></span><h2 id="progress-heading">In Progress</h2><span class="count">2</span></div>
+            <span class="column-menu">•••</span>
+          </div>
+          <div class="task-list">
+            <article class="task-card">
+              <div class="card-top"><span class="tag priority-high">HIGH</span><span class="card-menu">•••</span></div>
+              <h3>Build responsive navigation</h3>
+              <p>Create a navigation bar that works across screen sizes.</p>
+              <div class="card-footer"><span class="due-date">◷ Dec 06, 2026</span><span class="assignee orange">AS</span></div>
+            </article>
+            <article class="task-card">
+              <div class="card-top"><span class="tag priority-medium">MEDIUM</span><span class="card-menu">•••</span></div>
+              <h3>Set up GitHub repository</h3>
+              <p>Organize project files and add a useful README.</p>
+              <div class="card-footer"><span class="due-date">◷ Dec 07, 2026</span><span class="assignee">AS</span></div>
+            </article>
+          </div>
+          <button class="add-card" type="button" disabled>＋ Add a card</button>
+        </section>
+
+        <section class="column" aria-labelledby="done-heading">
+          <div class="column-header">
+            <div class="column-title"><span class="status-dot done-dot"></span><h2 id="done-heading">Done</h2><span class="count">1</span></div>
+            <span class="column-menu">•••</span>
+          </div>
+          <div class="task-list">
+            <article class="task-card completed">
+              <div class="card-top"><span class="tag priority-low">LOW</span><span class="card-menu">•••</span></div>
+              <h3>Choose project name</h3>
+              <p>Selected TaskFlow for the Kanban workspace.</p>
+              <div class="card-footer"><span class="due-date">✓ Completed</span><span class="assignee green">AS</span></div>
+            </article>
+          </div>
+          <div class="empty-hint"><span>✧</span><p>Small steps add up.<br>Keep the momentum going!</p></div>
+          <button class="add-card" type="button" disabled>＋ Add a card</button>
+        </section>
+      </section>
+      <footer class="page-footer">Made with focus <span>✦</span> TaskFlow Workspace · Week 1 UI</footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
